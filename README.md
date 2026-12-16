@@ -88,7 +88,7 @@ Estas são algumas das ferramentas e tecnologias que utilizo em meus projetos:
 - [**Teachgram**](https://github.com/brunowasch/teachgram): Plataforma de rede social full-stack desenvolvida com Java 17, Spring Boot 3.3, Spring Security, React 18 e PostgreSQL, com autenticação JWT e posts com feed de imagens.
 - [**Sistema de Registro de Cursos e Alunos**](https://github.com/brunowasch/Sistema-Curso): Aplicação desktop de banco de dados relacional para gerenciamento de cursos e rastreamento de matrículas (Java, Hibernate, PostgreSQL).
 - [**Cãotinho Zen**](https://github.com/brunowasch/teach3035-petshop): Aplicação web de gerenciamento para pet shop com formulários de cadastro de clientes/pets, modais interativos e persistência via LocalStorage (HTML5, CSS3, JavaScript).
-- [**WTech (GitHub User Search)**](https://github.com/brunowasch/wtech): Aplicação web interativa para buscar e descobrir perfis do GitHub consumindo a API REST oficial (React, Tailwind CSS).
+- [**WTech (Busca de Usuários do GitHub)**](https://github.com/brunowasch/wtech): Aplicação web interativa para buscar e descobrir perfis do GitHub consumindo a API REST oficial (React, Tailwind CSS).
 
 ## Idiomas que falo
 - 🇧🇷 Português — Nativo
